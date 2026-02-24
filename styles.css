@@ -1,0 +1,43 @@
+:root {
+  --bg: #0f172a;
+  --panel: #111827;
+  --card: #1f2937;
+  --text: #e5e7eb;
+  --muted: #9ca3af;
+  --accent: #3b82f6;
+  --ok: #16a34a;
+  --warn: #ca8a04;
+  --bad: #dc2626;
+}
+* { box-sizing: border-box; font-family: Inter, Segoe UI, Arial, sans-serif; }
+body { margin: 0; background: var(--bg); color: var(--text); }
+button,input,select,textarea { font: inherit; }
+.layout { display: grid; grid-template-columns: 240px 1fr; min-height: 100vh; }
+.sidebar { background: #020617; padding: 1rem; border-right: 1px solid #1e293b; }
+.brand { font-size: 1.1rem; font-weight: 700; margin-bottom: 1rem; }
+.nav button { width: 100%; text-align: left; margin-bottom: .5rem; padding: .6rem .75rem; border: 1px solid #334155; background: transparent; color: var(--text); border-radius: .5rem; cursor: pointer; }
+.nav button.active, .nav button:hover { background: #1e293b; }
+.main { padding: 1.2rem; }
+.row { display: flex; gap: .75rem; flex-wrap: wrap; }
+.card { background: var(--card); border: 1px solid #334155; padding: 1rem; border-radius: .6rem; }
+.stat { min-width: 220px; flex: 1; }
+.stat h2 { margin: 0; font-size: 1.6rem; }
+label { display:block; font-size:.85rem; color:var(--muted); margin:.3rem 0; }
+input,select,textarea { width:100%; background:#0b1220; border:1px solid #334155; color:var(--text); border-radius:.45rem; padding:.5rem .6rem; }
+textarea { min-height: 90px; }
+.btn { border: 1px solid #334155; background:#1d4ed8; color:white; padding:.55rem .75rem; border-radius:.45rem; cursor:pointer; }
+.btn.secondary { background:#334155; }
+.table { width:100%; border-collapse: collapse; }
+.table th,.table td { padding:.55rem; border-bottom:1px solid #334155; text-align:left; }
+.badge { padding:.2rem .5rem; border-radius:999px; font-size:.75rem; font-weight:600; }
+.Pending { background:#facc15; color:#111827; }
+.Confirmed { background:#22c55e; color:#052e16; }
+.Cancelled { background:#ef4444; color:#fff; }
+.login-wrap { max-width: 420px; margin: 8vh auto; }
+.login-wrap .card { background: var(--panel); }
+.hidden { display:none; }
+.notice { color: var(--muted); font-size: .85rem; }
+.calendar { display:grid; grid-template-columns: repeat(7, 1fr); gap:.5rem; }
+.day { background:#111827; border:1px solid #334155; min-height:90px; border-radius:.5rem; padding:.4rem; }
+.day b { font-size:.85rem; color:var(--muted); }
+.item { margin-top:.35rem; font-size:.75rem; padding:.2rem .35rem; border-radius:.35rem; color:#111; }
