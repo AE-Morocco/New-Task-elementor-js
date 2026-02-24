@@ -4,10 +4,6 @@
   --card: #1f2937;
   --text: #e5e7eb;
   --muted: #9ca3af;
-  --accent: #3b82f6;
-  --ok: #16a34a;
-  --warn: #ca8a04;
-  --bad: #dc2626;
 }
 * { box-sizing: border-box; font-family: Inter, Segoe UI, Arial, sans-serif; }
 body { margin: 0; background: var(--bg); color: var(--text); }
@@ -27,17 +23,18 @@ input,select,textarea { width:100%; background:#0b1220; border:1px solid #334155
 textarea { min-height: 90px; }
 .btn { border: 1px solid #334155; background:#1d4ed8; color:white; padding:.55rem .75rem; border-radius:.45rem; cursor:pointer; }
 .btn.secondary { background:#334155; }
+.btn.danger { background:#b91c1c; }
 .table { width:100%; border-collapse: collapse; }
-.table th,.table td { padding:.55rem; border-bottom:1px solid #334155; text-align:left; }
+.table th,.table td { padding:.55rem; border-bottom:1px solid #334155; text-align:left; vertical-align: top; }
 .badge { padding:.2rem .5rem; border-radius:999px; font-size:.75rem; font-weight:600; }
 .Pending { background:#facc15; color:#111827; }
 .Confirmed { background:#22c55e; color:#052e16; }
 .Cancelled { background:#ef4444; color:#fff; }
 .login-wrap { max-width: 420px; margin: 8vh auto; }
 .login-wrap .card { background: var(--panel); }
-.hidden { display:none; }
 .notice { color: var(--muted); font-size: .85rem; }
 .calendar { display:grid; grid-template-columns: repeat(7, 1fr); gap:.5rem; }
 .day { background:#111827; border:1px solid #334155; min-height:90px; border-radius:.5rem; padding:.4rem; }
 .day b { font-size:.85rem; color:var(--muted); }
 .item { margin-top:.35rem; font-size:.75rem; padding:.2rem .35rem; border-radius:.35rem; color:#111; }
+.itinerary { background:#0b1220; border:1px solid #334155; border-radius:.45rem; padding:.6rem; white-space: pre-wrap; color:#cbd5e1; }
